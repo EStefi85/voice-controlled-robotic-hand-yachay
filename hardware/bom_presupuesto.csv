@@ -1,0 +1,12 @@
+Item,Componente,Especificacion_Tecnica,Cantidad,Costo_Unitario_USD,Costo_Total_USD,Proveedor_Referencia
+1,Microcontrolador ESP32,ESP32 DevKit V1 (30/38 pines WiFi/BT Dual-Core),1,8.50,8.50,Tienda Electronica Local (Ibarra / Quito)
+2,Microfono Digital I2S,Modulo INMP441 Omnidireccional 24-bit,1,4.50,4.50,Robotics Ecuador / Importacion
+3,Servomotores,Servomotor MG996R / SG90 (180 grados torque metalico),5,4.00,20.00,Tienda Electronica Local (Ibarra)
+4,Fuente de Alimentacion,Fuente conmutada 5V 5A dedicada para servos,1,9.00,9.00,Mundo Electronico Ibarra
+5,Filamento Impresion 3D,PLA 1.75 mm (aprox. 250g para palma dedos y antebrazo),1,6.00,6.00,FabLab Yachay Tech / Local
+6,Capacitores de Filtrado,1x Ceramico 100 nF (104) + 1x Electrolitico 1000 uF 16V,2,0.40,0.80,Mundo Electronico Ibarra
+7,Pulsador y Resistencia,Boton tactil Push-to-Talk + LED indicador,1,0.50,0.50,Mundo Electronico Ibarra
+8,Protoboard y Cableado,Protoboard 400 pts + Cables Dupont + Hilo nylon tendones,1,4.50,4.50,Tienda Electronica Local (Ibarra)
+9,Tornilleria y Ejes,Pernos M3 / pasadores para articulaciones falangicas,1,1.50,1.50,Ferreteria Local (Urcuqui / Ibarra)
+,,,,,,
+,,TOTAL ESTIMADO DEL PROYECTO (USD),,,55.30,Dentro del presupuesto sugerido ($60 USD)
